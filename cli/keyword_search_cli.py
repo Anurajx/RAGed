@@ -1,7 +1,8 @@
 import argparse
 
 from lib.keyword_search import search_logic
-from lib.search_utils import load_dataset
+
+# from lib.search_utils import load_dataset
 
 
 def main() -> None:
